@@ -10,23 +10,23 @@ class DaftarCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/parham-alvani/notes-linux/releases/download/v0.36.0/daftar-cli-0.36.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c204d05d99f38faa3d8a7bcd48cc3f2facae31c00baa21e0a9f5b36e5c1c1967"
+      url "https://github.com/parham-alvani/notes-linux/releases/download/v0.37.0/daftar-cli-0.37.0-aarch64-apple-darwin.tar.gz"
+      sha256 "731855ea95ce58f2c92641b546d5c5dd894be11fb3ebf93bbb839a49214b456e"
     end
     on_intel do
-      url "https://github.com/parham-alvani/notes-linux/releases/download/v0.36.0/daftar-cli-0.36.0-x86_64-apple-darwin.tar.gz"
-      sha256 "452b75d263ca4e2e40c97fcf007ee342c2bd03cbdad8910c6a4c082748314b9c"
+      url "https://github.com/parham-alvani/notes-linux/releases/download/v0.37.0/daftar-cli-0.37.0-x86_64-apple-darwin.tar.gz"
+      sha256 "2ab01a9c7936301f5e435e0013c600f9260866c6a75aa85b10dec2e8bd54b1fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/parham-alvani/notes-linux/releases/download/v0.36.0/daftar-cli-0.36.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "00f84a95094be50e04acb56cdede1c5cf768c41086464a65e316535e3b506a42"
+      url "https://github.com/parham-alvani/notes-linux/releases/download/v0.37.0/daftar-cli-0.37.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "36f2ac8398803138278264309cabf686aab45051e56bc620433c5e788a37191a"
     end
     on_intel do
-      url "https://github.com/parham-alvani/notes-linux/releases/download/v0.36.0/daftar-cli-0.36.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0cb64fad3a93f48e3d7a07f9c8772f7846d5951200ef0ff8ef58c958dd2e9a23"
+      url "https://github.com/parham-alvani/notes-linux/releases/download/v0.37.0/daftar-cli-0.37.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "205bb91d9a0b881630c58b3d0435d969937a5a3428eb45f3b71eef0e84ae6b1a"
     end
   end
 
