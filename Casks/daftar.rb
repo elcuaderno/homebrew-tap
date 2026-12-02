@@ -1,6 +1,6 @@
 cask "daftar" do
-  version "0.35.1"
-  sha256 "5582166394be60f4b7061cc9c1c73b7579ec50cb73200d377a623dbb5b82c3f3"
+  version "0.36.0"
+  sha256 "f0f342bd15596969d3885b8bbcd929e2eece2361d89043992267f416a8068d82"
 
   url "https://github.com/parham-alvani/notes-mac/releases/download/v#{version}/Daftar-#{version}.zip"
   name "Daftar"
