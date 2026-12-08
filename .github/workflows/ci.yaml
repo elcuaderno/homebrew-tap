@@ -15,20 +15,20 @@ jobs:
       - uses: Homebrew/actions/setup-homebrew@main
       - name: Tap this checkout
         run: |
-          rm -rf "$(brew --repository)/Library/Taps/parham-alvani/homebrew-tap"
-          mkdir -p "$(brew --repository)/Library/Taps/parham-alvani"
-          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/parham-alvani/homebrew-tap"
-          brew trust parham-alvani/tap
-      - run: brew style parham-alvani/tap
+          rm -rf "$(brew --repository)/Library/Taps/elcuaderno/homebrew-tap"
+          mkdir -p "$(brew --repository)/Library/Taps/elcuaderno"
+          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/elcuaderno/homebrew-tap"
+          brew trust elcuaderno/tap
+      - run: brew style elcuaderno/tap
       # A release is newer than the cask until the next bump; bump keeps the
       # version, so CI does not fail in that time.
-      - run: brew audit --cask --strict --online --except=livecheck_version parham-alvani/tap/daftar
-      - run: brew install --cask parham-alvani/tap/daftar
+      - run: brew audit --cask --strict --online --except=livecheck_version elcuaderno/tap/daftar
+      - run: brew install --cask elcuaderno/tap/daftar
       - run: test -d /Applications/Daftar.app
       - run: brew uninstall --cask daftar
-      - run: brew audit --formula --strict --online parham-alvani/tap/daftar-cli
-      - run: brew install parham-alvani/tap/daftar-cli
-      - run: brew test parham-alvani/tap/daftar-cli
+      - run: brew audit --formula --strict --online elcuaderno/tap/daftar-cli
+      - run: brew install elcuaderno/tap/daftar-cli
+      - run: brew test elcuaderno/tap/daftar-cli
       - run: brew uninstall daftar-cli
 
   linux:
@@ -39,9 +39,9 @@ jobs:
       - uses: Homebrew/actions/setup-homebrew@main
       - name: Tap this checkout
         run: |
-          rm -rf "$(brew --repository)/Library/Taps/parham-alvani/homebrew-tap"
-          mkdir -p "$(brew --repository)/Library/Taps/parham-alvani"
-          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/parham-alvani/homebrew-tap"
-          brew trust parham-alvani/tap
-      - run: brew install parham-alvani/tap/daftar-cli
-      - run: brew test parham-alvani/tap/daftar-cli
+          rm -rf "$(brew --repository)/Library/Taps/elcuaderno/homebrew-tap"
+          mkdir -p "$(brew --repository)/Library/Taps/elcuaderno"
+          ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/elcuaderno/homebrew-tap"
+          brew trust elcuaderno/tap
+      - run: brew install elcuaderno/tap/daftar-cli
+      - run: brew test elcuaderno/tap/daftar-cli

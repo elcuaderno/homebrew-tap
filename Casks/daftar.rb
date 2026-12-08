@@ -2,10 +2,10 @@ cask "daftar" do
   version "0.36.2"
   sha256 "677b8351fd40e5fac51d8100ebe90a0b4ce8bea4635c82dbb9c4b5d16b58c63b"
 
-  url "https://github.com/parham-alvani/notes-mac/releases/download/v#{version}/Daftar-#{version}.zip"
+  url "https://github.com/elcuaderno/daftar-mac/releases/download/v#{version}/Daftar-#{version}.zip"
   name "Daftar"
   desc "Native app for an Obsidian vault in a Git repository"
-  homepage "https://github.com/parham-alvani/notes-mac"
+  homepage "https://github.com/elcuaderno/daftar-mac"
 
   livecheck do
     url :url
