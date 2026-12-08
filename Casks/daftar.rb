@@ -5,7 +5,7 @@ cask "daftar" do
   url "https://github.com/elcuaderno/daftar-mac/releases/download/v#{version}/Daftar-#{version}.zip"
   name "Daftar"
   desc "Native app for an Obsidian vault in a Git repository"
-  homepage "https://github.com/elcuaderno/daftar-mac"
+  homepage "https://elcuaderno.github.io/"
 
   livecheck do
     url :url

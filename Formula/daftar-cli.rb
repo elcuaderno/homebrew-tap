@@ -1,10 +1,10 @@
 class DaftarCli < Formula
   desc "Command-line tool for an Obsidian vault in a Git repository"
-  homepage "https://github.com/elcuaderno/daftar-linux"
+  homepage "https://elcuaderno.github.io/"
   license "GPL-3.0-only"
 
   livecheck do
-    url :homepage
+    url :stable
     strategy :github_latest
   end
 
