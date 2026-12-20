@@ -10,23 +10,23 @@ class DaftarCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/elcuaderno/daftar-linux/releases/download/v0.39.7/daftar-cli-0.39.7-aarch64-apple-darwin.tar.gz"
-      sha256 "5dd97af4b41a801eb2faa6bcd3e9c2ad44008e848db5d70480269c43599da04b"
+      url "https://github.com/elcuaderno/daftar-linux/releases/download/v0.40.1/daftar-cli-0.40.1-aarch64-apple-darwin.tar.gz"
+      sha256 "ff0ce869943c3a9095fd8ee719010670ab9b1a31407d67f87f262743909159f1"
     end
     on_intel do
-      url "https://github.com/elcuaderno/daftar-linux/releases/download/v0.39.7/daftar-cli-0.39.7-x86_64-apple-darwin.tar.gz"
-      sha256 "fdd92500c697c6753765293adbcc8685a877967353c9fdd29be549883389e3f8"
+      url "https://github.com/elcuaderno/daftar-linux/releases/download/v0.40.1/daftar-cli-0.40.1-x86_64-apple-darwin.tar.gz"
+      sha256 "747c759c92933c2241e4b4a3c2a82b8e3fb19297842ea912c15f07d632d07652"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/elcuaderno/daftar-linux/releases/download/v0.39.7/daftar-cli-0.39.7-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "998ce5a8e69e5f430e542413c4d04fabeafbce6b1b8f77ad3d16bb0c769568a9"
+      url "https://github.com/elcuaderno/daftar-linux/releases/download/v0.40.1/daftar-cli-0.40.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "eee879fcf276dc00cb0fac65a0896e73f2625e0abeec8b9baa6168fdf1eb1e2a"
     end
     on_intel do
-      url "https://github.com/elcuaderno/daftar-linux/releases/download/v0.39.7/daftar-cli-0.39.7-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5f5f98cb08a9729dacf9dbbab3f9d631446b98ceef9cfa8c490f0afd3ca727aa"
+      url "https://github.com/elcuaderno/daftar-linux/releases/download/v0.40.1/daftar-cli-0.40.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "95ad6268022d8e2ab687f415cfe4e9b6ed039eff89a1678186fba5a8806852b6"
     end
   end
 
