@@ -1,6 +1,6 @@
 cask "daftar" do
-  version "0.38.8"
-  sha256 "39bede395ed3476fb0df2faf4fd4a11af5a0ff2957c6308f19dc61e311aef9c2"
+  version "0.39.0"
+  sha256 "7e6af522ff1163c0943a788917bec12d50b41b5756fa4d6176a2cd9c6e766b1e"
 
   url "https://github.com/elcuaderno/daftar-mac/releases/download/v#{version}/Daftar-#{version}.zip"
   name "Daftar"
@@ -13,7 +13,7 @@ cask "daftar" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :sequoia
+  depends_on macos: :tahoe
 
   app "Daftar.app"
 
