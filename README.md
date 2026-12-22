@@ -5,19 +5,17 @@ The Homebrew cask and formula of [Daftar](https://elcuaderno.github.io), from [E
 ## Install
 
 ```sh
-brew tap elcuaderno/tap
-brew trust elcuaderno/tap
-brew install --cask daftar
-brew install daftar-cli
+brew install --cask elcuaderno/tap/daftar
+brew install elcuaderno/tap/daftar-cli
 ```
 
-Homebrew loads casks from a third-party tap only after you trust it with `brew trust`.
+The full name makes Homebrew trust that cask or formula alone, not the whole tap. To use the short names, trust each one first: `brew tap elcuaderno/tap`, then `brew trust --cask elcuaderno/tap/daftar` or `brew trust --formula elcuaderno/tap/daftar-cli`.
 
 ## Casks
 
 | Cask | App | Source |
 | --- | --- | --- |
-| `daftar` | Daftar: a native macOS app for an Obsidian vault in a Git repository (Apple silicon, macOS 15 or later) | [daftar-mac](https://github.com/elcuaderno/daftar-mac) |
+| `daftar` | Daftar: a native macOS app for an Obsidian vault in a Git repository (Apple silicon, macOS 26 or later) | [daftar-mac](https://github.com/elcuaderno/daftar-mac) |
 
 ## Formulae
 

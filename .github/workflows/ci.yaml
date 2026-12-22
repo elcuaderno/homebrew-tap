@@ -7,12 +7,20 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
+  actionlint:
+    uses: elcuaderno/.github/.github/workflows/actionlint.yaml@main # zizmor: ignore[unpinned-uses]
+
   test:
     runs-on: macos-26
     steps:
-      - uses: actions/checkout@v7
-      - uses: Homebrew/actions/setup-homebrew@main
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: Homebrew/actions/setup-homebrew@adc387859055a3361ce97cd8b835d79563269a3f # 2026.12.21.1
       - name: Tap this checkout
         run: |
           rm -rf "$(brew --repository)/Library/Taps/elcuaderno/homebrew-tap"
@@ -35,8 +43,10 @@ jobs:
     # The formula on Linuxbrew.
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: Homebrew/actions/setup-homebrew@main
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: Homebrew/actions/setup-homebrew@adc387859055a3361ce97cd8b835d79563269a3f # 2026.12.21.1
       - name: Tap this checkout
         run: |
           rm -rf "$(brew --repository)/Library/Taps/elcuaderno/homebrew-tap"

@@ -6,16 +6,20 @@ on:
     - cron: "0 6 * * *"
   workflow_dispatch:
 
-permissions:
-  contents: write
-  # A push with the workflow's token starts no workflow, so a bump starts CI itself.
-  actions: write
+permissions: {}
 
 jobs:
   daftar:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      # A push with the workflow's token starts no workflow, so a bump starts CI itself.
+      actions: write
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The bump is pushed with them.
+          persist-credentials: true
       - name: Update the cask to the latest daftar-mac release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -51,8 +55,15 @@ jobs:
 
   daftar-cli:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      # A push with the workflow's token starts no workflow, so a bump starts CI itself.
+      actions: write
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The bump is pushed with them.
+          persist-credentials: true
       - name: Update the formula to the latest daftar-linux release
         env:
           GH_TOKEN: ${{ github.token }}
